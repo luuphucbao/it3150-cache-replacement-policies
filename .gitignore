@@ -1,0 +1,26 @@
+# Ignore everything at root by default to keep the repo focused on source code
+/*
+
+# Allow only clean repository files and directories
+!.gitignore
+!README.md
+!pytest.ini
+!requirements.txt
+!src/
+!tests/
+!data/
+!demo_results/
+!images/
+
+# Exclude old weekly screenshots / slide previews from images/
+images/pytest_tuan_*.png
+images/slide_1_preview.png
+
+# Python caches and local tooling
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+
+# Regenerable trace files (run: python -m src.generate_traces)
+traces/
